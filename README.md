@@ -10,7 +10,7 @@ An autonomous AI-powered news intelligence agent that fetches top global headlin
 - Exposes a **FastAPI** HTTP service (`GET /health`, `POST /run`) for containerized cloud execution
 - Runs privately on **Google Cloud Run** (scales to zero when idle) and triggers daily at **8:00 AM IST** via **Cloud Scheduler**
 
-<img width="1155" height="290" alt="Screenshot 2026-01-18 142619" src="https://github.com/user-attachments/assets/54cd4e31-c394-470a-95c7-c7b98a4394b3" />
+![News Summarization Flowchart](assets/flowchart.png)
 
 ## 🧠 Tech Stack
 - **Language & API:** Python 3.10+, FastAPI, Uvicorn
